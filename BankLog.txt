@@ -1,0 +1,5 @@
+02-11-2026 09:31:10 | SUCCESS | Deposit: 2000
+
+02-11-2026 10:00:17 | SUCCESS | Withdrawal: 2000
+02-11-2026 10:06:49 | SUCCESS | Withdrawal: 2000
+02-11-2026 10:08:06 | FAILURE | Invalid Choice

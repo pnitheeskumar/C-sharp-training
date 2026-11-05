@@ -2,6 +2,7 @@ using System;
 public class grade {
     public static void Main(string[] args)
     {
+        try{
         //percentage calculation
         Console.WriteLine("Enter the Obtained marks and Total marks:");
         int Obtained_marks = Convert.ToInt32(Console.ReadLine());
@@ -30,6 +31,10 @@ public class grade {
         else
         {
             Console.WriteLine("Fail");
+        }}
+        catch(FormatException)
+        {
+            Console.WriteLine("Please enter valid numbers");
         }
 
     }}
